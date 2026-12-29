@@ -1,0 +1,11 @@
+{
+  "appId": "com.notolivier12.wickwater",
+  "appName": "Wickwater",
+  "webDir": "www",
+  "backgroundColor": "#0c3f4a",
+  "ios": { "contentInset": "never", "scrollEnabled": false },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 400, "backgroundColor": "#0c3f4a", "showSpinner": false },
+    "StatusBar": { "style": "DARK", "overlaysWebView": true }
+  }
+}

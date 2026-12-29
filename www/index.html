@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wickwater</title>
+<meta name="claude:search" content="Wickwater is a one-thumb arcade game about keeping a lighthouse. The player drags to aim a beam of light, guides boats away from the rocks and keeps the light off sea serpents, night after night. Flat, screenprint-style night sea with a red and white striped lighthouse.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sea" aria-label="Night sea around a lighthouse. Drag to aim the light, or use the arrow keys."></canvas>
+
+  <div id="hud" hidden>
+    <div id="lamps" role="img" aria-label="3 lamps left"></div>
+    <div id="score">0</div>
+    <button id="pause" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+  </div>
+  <div id="banner" aria-live="polite"><b></b><span></span></div>
+  <p id="hint" aria-live="polite"></p>
+
+  <section id="title" class="sheet">
+    <h1>Wickwater</h1>
+    <div class="foot">
+      <p id="lead">Light the boats home. Leave the serpent in the dark.</p>
+      <button id="play" class="big">Light the lamp</button>
+      <div id="lenses" role="radiogroup" aria-label="Lens colour"></div>
+      <p id="lensnote"></p>
+      <button class="plain mute"></button>
+    </div>
+  </section>
+
+  <section id="paused" class="sheet dim" hidden>
+    <h2>Paused</h2>
+    <div class="foot">
+      <button id="resume" class="big">Keep going</button>
+      <button class="plain mute"></button>
+      <button class="plain quit">End this watch</button>
+    </div>
+  </section>
+
+  <section id="over" class="sheet dim" hidden>
+    <h2 id="overhead">The lamp is out</h2>
+    <div class="result"><strong id="final">0</strong><span id="best"></span></div>
+    <div class="foot">
+      <p id="tally"></p>
+      <button id="again" class="big">Light the lamp again</button>
+      <button class="plain home">Back to the harbour</button>
+    </div>
+  </section>
+</main>
+<script src="capacitor.js"></script>
+<script src="native.js"></script>
+<script src="sound.js"></script>
+<script src="art.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

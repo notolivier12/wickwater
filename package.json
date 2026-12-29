@@ -1,0 +1,27 @@
+{
+  "name": "wickwater",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wickwater, a one-thumb lighthouse game for iPhone",
+  "scripts": {
+    "play": "python3 -m http.server 8080 -d www",
+    "sync": "cap sync ios",
+    "open": "cap open ios",
+    "set-id": "node scripts/set-id.js"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.2.1",
+    "@capacitor/preferences": "^9.0.3",
+    "@capacitor/splash-screen": "^9.0.3",
+    "@capacitor/status-bar": "^9.0.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "@fontsource/londrina-solid": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
