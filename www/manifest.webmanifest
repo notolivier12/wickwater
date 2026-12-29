@@ -1,0 +1,17 @@
+{
+  "name": "Wickwater",
+  "short_name": "Wickwater",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c3f4a",
+  "theme_color": "#0c3f4a",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

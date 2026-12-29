@@ -2,6 +2,10 @@
 
 A one-thumb lighthouse game for iPhone. The game is in `www/`, and `ios/` is the Xcode project around it.
 
+Play it: https://notolivier12.github.io/wickwater/
+
+Every push to `main` that changes `www/` updates that page. The steps below are only for the App Store.
+
 ## Before anything else
 1. Join the Apple Developer Program at developer.apple.com (99 USD a year; the account holder must be a legal adult).
 2. Install Node 24 or later, then run `npm install` in this folder. Xcode needs the files it downloads.
